@@ -1,0 +1,60 @@
+/* menu.css (Menu View Specific Styles) */
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #ffffff;
+    margin: 0;
+    padding: 20px;
+    color: #333; 
+}
+
+#menu-container {
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+/* Shop Name aur Title */
+.menu-title {
+    text-align: center;
+    color: #e74c3c; 
+    font-size: 1.5em;
+    margin-bottom: 5px;
+}
+
+.menu-separator {
+    border-top: 1px solid #ddd;
+    margin: 10px 0 25px 0;
+}
+
+/* Category Style */
+.menu-category h4 {
+    border-bottom: 2px solid #4A90E2; 
+    padding-bottom: 5px;
+    margin-top: 25px;
+    color: #2c3e50;
+    font-size: 1.1em;
+}
+
+/* Item Style */
+.menu-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px dotted #ecf0f1;
+    font-size: 0.95em;
+}
+
+.item-name {
+    font-weight: 500;
+}
+
+.item-price {
+    font-weight: bold;
+    color: #27ae60; 
+}
+
+#loader {
+    text-align: center;
+    padding: 50px;
+    color: #95a5a6;
+}

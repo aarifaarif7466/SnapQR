@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="card-title">InfoQR Digital Card</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="main-view-container" id="main-card-view">
+        <div class="card-container">
+            <img src="profile.jpg" alt="Profile Pic" class="profile-pic" id="profile-img">
+            <h2 id="client-name"></h2>
+            <p class="tagline" id="client-tagline"></p>
+            
+            <div class="icon-grid" id="icon-grid-container">
+                </div>
+
+            <div id="qr-section">
+                <div id="qr-container" class="hidden"> 
+                    <p class="qr-text">Scan to share this SnapQR link:</p>
+                    <div id="qrcode"></div>
+                </div>
+
+                <div id="password-form" class="hidden">
+                    <p>Enter Secret Code to Reveal QR:</p>
+                    <input type="password" id="qr-password" placeholder=" Code">
+                    <button onclick="checkPassword()">Reveal</button>
+                    <p id="error-message" style="color: red; display: none; margin-top: 10px;">Incorrect Code!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="main-view-container hidden" id="game-view">
+        <div class="card-container game-container">
+            <a href="javascript:void(0)" onclick="switchView('main-card-view')" class="back-button">
+                <i class="fas fa-arrow-left"></i> Back
+            </a>
+            <h3>🎮 Game IDs Section</h3>
+            <p class="tagline">Click game name to copy the ID instantly.</p>
+
+            <div class="game-content">
+                <div class="game-list" id="game-list-container">
+                    </div>
+
+                <div class="id-display">
+                    <p class="id-prompt">Selected Game ID will appear here:</p>
+                    <p class="current-id" id="current-game-id">---</p>
+                    <button class="copy-id-button" id="copy-id-btn" onclick="copyCurrentID()">Copy ID</button>
+                    <span id="copy-status" class="copy-status"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <p class="footer-text">Made with 💙 by SnapQR Service</p>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

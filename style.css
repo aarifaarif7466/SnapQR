@@ -1,0 +1,262 @@
+/* style.css (Final Secure Theme with Game View) */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f0f4f8; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.card-container {
+    background: white;
+    padding: 25px 30px 40px;
+    border-radius: 25px; 
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15); 
+    text-align: center;
+    width: 320px;
+    color: #333;
+    border: 1px solid #e0e6ec; 
+}
+
+/* --- Core View Switching Fix --- */
+.hidden {
+    display: none !important; 
+}
+
+.main-view-container {
+    width: 100%;
+    max-width: 380px; /* Card ki width */
+    display: flex;
+    justify-content: center;
+    /* Yeh zaroori hai ki .main-view-container ko display block/flex mile */
+}
+
+/* --- Header Section --- */
+.profile-pic {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%; /* CIRCULAR PHOTO */
+    object-fit: cover;
+    border: 4px solid #007bff; 
+    margin: 0 auto 15px;
+    box-shadow: 0 0 0 4px rgba(0, 123, 255, 0.3); 
+}
+
+h2 {
+    font-weight: 700;
+    margin-bottom: 5px;
+    color: #1a202c; 
+}
+
+.tagline {
+    font-size: 0.95em;
+    font-style: italic;
+    opacity: 0.8;
+    color: #4a5568;
+    margin-bottom: 30px;
+}
+
+/* --- Icon Grid Styling --- */
+.icon-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 15px 5px; 
+    margin-bottom: 30px;
+}
+
+.icon-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: #4a5568; 
+    padding: 5px;
+    transition: transform 0.2s;
+}
+
+.icon-item:hover {
+    transform: translateY(-3px);
+    color: #007bff;
+}
+
+.icon-link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #e9f2ff; 
+    color: #007bff; 
+    width: 55px;
+    height: 55px;
+    border-radius: 12px;
+    font-size: 24px;
+    margin-bottom: 5px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.08);
+}
+
+.icon-item:hover .icon-link {
+    background-color: #d6eaff;
+}
+
+.icon-item span {
+    font-size: 0.75em;
+    font-weight: 500;
+    text-align: center;
+}
+
+/* --- QR and Password Form Styling --- */
+#qr-section {
+    margin-top: 30px;
+    border-top: 1px solid #e0e6ec;
+    padding-top: 20px;
+    text-align: center;
+}
+
+#password-form {
+    padding: 15px;
+    border: 1px dashed #007bff;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+#qr-password {
+    padding: 8px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 150px;
+    text-align: center;
+}
+
+#password-form button {
+    padding: 8px 15px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#password-form button:hover {
+    background-color: #0056b3;
+}
+
+#qrcode {
+    padding: 10px;
+    background-color: white;
+    width: fit-content;
+    border-radius: 5px;
+    margin: 10px auto 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.qr-text {
+    font-size: 0.8em;
+    color: #6c757d;
+}
+
+.footer-text {
+    font-size: 0.7em;
+    color: #a0aec0;
+    margin-top: 15px;
+}
+
+/* ************************************ */
+/* --- NEW GAME VIEW STYLING --- */
+/* ************************************ */
+
+.game-container {
+    padding: 20px 25px;
+}
+
+.back-button {
+    float: left;
+    text-decoration: none;
+    color: #007bff;
+    font-size: 0.9em;
+    margin-bottom: 20px;
+    display: block;
+}
+
+.game-content {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+    text-align: left;
+}
+
+.game-list {
+    flex: 1; 
+    border-right: 1px solid #e0e6ec;
+    padding-right: 15px;
+}
+
+.game-button {
+    display: block;
+    width: 100%;
+    padding: 10px 5px;
+    margin-bottom: 8px;
+    background-color: #f7f9fb;
+    border: 1px solid #e0e6ec;
+    border-radius: 8px;
+    text-align: left;
+    cursor: pointer;
+    font-size: 0.9em;
+    transition: background-color 0.2s;
+}
+
+.game-button:hover, .game-button.selected {
+    background-color: #e9f2ff;
+    border-color: #007bff;
+    color: #007bff;
+    font-weight: 600;
+}
+
+.id-display {
+    flex: 2;
+    padding-left: 15px;
+    text-align: center;
+}
+
+.id-prompt {
+    font-size: 0.8em;
+    color: #6c757d;
+    margin-bottom: 5px;
+}
+
+.current-id {
+    font-size: 1.2em;
+    font-weight: 700;
+    color: #1a202c;
+    word-break: break-all;
+    background-color: #ffe0b2; /* Highlight */
+    padding: 10px;
+    border-radius: 5px;
+    margin: 5px 0 15px;
+}
+
+.copy-id-button {
+    background-color: #00c853;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.2s;
+    width: 100%;
+}
+
+.copy-id-button:hover {
+    background-color: #00a044;
+}
+
+.copy-status {
+    display: block;
+    margin-top: 10px;
+    font-size: 0.8em;
+    color: #00c853;
+}
